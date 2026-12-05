@@ -3,26 +3,30 @@
 http://stream.radioparadise.com/mellow-flacm
 #EXTINF:0, - RP MAIN
 http://stream.radioparadise.com/flacm
+#EXTINF:0, - RP ROCK
+http://stream.radioparadise.com/rock-flacm
 #EXTINF:0, - RP GLOBAL
 http://stream.radioparadise.com/global-flacm
 #EXTINF:0, - RP BEYOND
 http://stream.radioparadise.com/beyond-flacm
-#EXTINF:0, - RP ROCK
-http://stream.radioparadise.com/rock-flacm
 #EXTINF:0, - Radio Paradise 2050
 http://stream.radioparadise.com/radio2050-flacm
 #EXTINF:0, - Radio Paradise Serenity
 http://stream.radioparadise.com/serenity
+#EXTINF:0, - Radio Paradise Velvet
+http://stream.radioparadise.com/velvet-320
+#EXTINF:0, - Radio Paradise Parasoul
+http://stream.radioparadise.com/parasoul-320
+#EXTINF:0, - Radio Paradise Sanctuary
+http://stream.radioparadise.com/sanctuary
+#EXTINF:0, - Radio Paradise Kfat
+http://stream.radioparadise.com/kfat-320
 #EXTINF:0, - NEW CLEAR RADIO
 http://live.ncradio.fm/320
-#EXTINF:0, - NME 1
-http://listen-nme.sharp-stream.com/nme1high.mp3
-#EXTINF:0, - NME 2
-http://listen-nme.sharp-stream.com/nme2high.mp3
 #EXTINF:0, - timewarp ireland
 http://141.94.205.245:8052/stream
 #EXTINF:0, - JB Radio 2
-http://161.97.135.80:8001/flac
+http://mediacp.jb-radio.net:8001/flac
 #EXTINF:0, - Naim Radio Flac
 http://mscp3.live-streams.nl:8360/flac.flac
 #EXTINF:0, - Radio Caroline
@@ -45,16 +49,8 @@ http://mediaserv33.live-streams.nl:8034/stream
 http://mediaserv33.live-streams.nl:8036/stream
 #EXTINF:0, - RADIO SINGSING
 http://stream.sing-sing-bis.org:8000/singsingFlac
-#EXTINF:0, - Motherearth Flac-Lo
-https://motherearth.streamserver24.com/listen/motherearth/motherearth.flac-lo
-#EXTINF:0, - Motherearth 192
-https://motherearth.streamserver24.com/listen/motherearth/motherearth
 #EXTINF:0, - SOMA FOLK
 http://ice2.somafm.com/folkfwd-128-aac
-#EXTINF:0, - Soma Groove Salad Flac HLS
-https://hls.somafm.com/hls/groovesalad/FLAC/program.m3u8
-#EXTINF:0, - Soma Groove Salad Flac HLS Unprocessed
-https://hls.somafm.com/hls/gs-unprocessed/FLAC/program.m3u8
 #EXTINF:0, - Soma Groove Salad 320k AAC Stereo
 https://hls.somafm.com/hls/groovesalad/320k/program.m3u8
 #EXTINF:0, - Soma Groove Salad 320k AAC Surround
@@ -98,7 +94,7 @@ http://as-hls-ww-live.akamaized.net/pool_61510571/live/ww/bbc_radio_norfolk/bbc_
 #EXTINF:0, - 60North Radio
 http://r5.zetcast.net/flac
 #EXTINF:0, - Radio Calico
-https://radio3.radio-calico.com:8443/calico
+https://stream.radio-calico.com/calico
 #EXTINF:0, - MaXXima
 http://maxxima.mine.nu:8000/maxx.ogg
 #EXTINF:0, - SUN RADIO FLAC
@@ -107,10 +103,10 @@ http://diffusion.lafrap.fr:8000/sun.flac
 http://master.net-radio.fr:80/h2oradio.flac
 #EXTINF:0, - THE CHEESE FLAC
 https://station.thecheese.co.nz/listen/the_cheese/flac
-#EXTINF:0, - 95B FM FLAC
-https://streams.95bfm.com/stream112
 #EXTINF:0, - Magic Radio Flac
 http://flac.magic-radio.net/flac
+#EXTINF:0, - 95B FM FLAC
+https://streams.95bfm.com/stream112
 #EXTINF:0, - HILINE JAZZ
 http://mediaserv38.live-streams.nl:8006/stream
 #EXTINF:0, - Linn Jazz
@@ -118,9 +114,9 @@ http://radio.linn.co.uk:8000/stream
 #EXTINF:0, - LBC
 http://icecast.thisisdax.com/LBCUK
 #EXTINF:0, - Talksport
-http://radio.talksport.com/stream
+http://talksport.live.stream.broadcasting.news/stream-mp3?ref=RF
 #EXTINF:0, - Talksport 2
-http://radio.talksport.com/stream2
+http://talksport.live.stream.broadcasting.news/stream2-mp3?ref=RF
 #EXTINF:0, - Linn Classical
 http://radio.linn.co.uk:8004/stream
 #EXTINF:0, - Naim Classical
@@ -130,9 +126,11 @@ http://uk3.internet-radio.com:8405/live
 #EXTINF:0, - Insanity
 https://stream.cor.insanityradio.com/insanity.flac
 #EXTINF:0, - Frequence3
-http://master.net-radio.fr:80/frequence3.flac
-#EXTINF:0, - Frequence3urban
-http://ice1.ikoula.net-radio.fr:80/frequence3urban.flac
+https://frequence3.net-radio.fr/frequence3.flac
+#EXTINF:0, - Frequence3gold
+https://frequence3.net-radio.fr/frequence3gold.flac
+#EXTINF:0, - Frequence3dance
+https://frequence3.net-radio.fr/frequence3dance.flac
 #EXTINF:0, - Sector Space
 http://89.223.45.5:8000/space-flac
 #EXTINF:0, - Sector Progressive
@@ -159,14 +157,10 @@ http://amp.cesnet.cz:8000/cro-d-dur.flac
 http://amp.cesnet.cz:8000/cro-radio-wave.flac
 #EXTINF:0, - Ceský Jazz
 http://amp.cesnet.cz:8000/cro-jazz.flac
-#EXTINF:-131, - Radiozurnal
-http://amp.cesnet.cz:8000/cro1-256.ogg
 #EXTINF:0, - HILINE France Radio
 http://mediaserv21.live-streams.nl:8000/stream
 #EXTINF:0, - 107.8 Radio Jackie Finesse - The Sound of South West London
 http://media.radiojackie.com:5873/;
-#EXTINF:0, - KRUI
-http://krui.student-services.uiowa.edu:8000/listen
 #EXTINF:0, - OrganLive
 https://play.organlive.com:7010/320
 #EXTINF:0, - Deepvibes Radio
@@ -225,8 +219,6 @@ http://rnt.hpi.fr/evasion75
 https://secureonair.krone.at/kronehit-ultra-hd.aac
 #EXTINF:0, - Lovely
 http://rnt.hpi.fr/Lovely
-#EXTINF:0, - 1 Plius
-http://radio.m-1.fm/m1plius/aacp320
 #EXTINF:0, - Mbs
 http://rnt.hpi.fr/mbs
 #EXTINF:0, - 70 80s hq hits
@@ -239,8 +231,6 @@ http://retro.dancewave.online/retrodance.flac.ogg
 http://mscp3.live-streams.nl:8340/jazz-flac.flac
 #EXTINF:0, - Joyhits Flac
 http://joyhits.online/joyhits.flac.ogg
-#EXTINF:0, - Motherearth 192 Jazz
-https://motherearth.streamserver24.com/listen/motherearth_jazz/motherearth.jazz
 #EXTINF:0, - BDPST ROCK Radio
 http://s2.audiostream.hu:8091/bdpstrock_FLAC
 #EXTINF:0, - Danubius Radio
@@ -255,8 +245,6 @@ http://radiosputnik.nl:8002/flac
 https://mp3.radiox.ch/standard.ogg
 #EXTINF:0, - OpenSky radio
 https://audio.opensky.radio:8082/flac?_res_tag_=audio
-#EXTINF:0, - La SuperSonica
-http://c11.radioboss.fm:8093/stream
 #EXTINF:0, - Zappa Stream Radio
 https://streams.norbert.de/zappa.flac
 #EXTINF:0, - Pi Ano
@@ -273,8 +261,6 @@ http://stream.lesonparisien.com/live.flac
 https://stream.punkrockers-radio.de:8443/prr.flac
 #EXTINF:0, - Absolutely Top
 http://cdn05.radio.cloud:8120/ATD-OMNIA-GAT
-#EXTINF:0, - Scenesat
-http://oscar.scenesat.com:8000/scenesatmax
 #EXTINF:0, - Sanctuary 80s
 http://66.94.113.88:8000/retro_ultra_hq
 #EXTINF:0, - Forever Bordeaux
@@ -299,20 +285,10 @@ http://listen-nation.sharp-stream.com/lovenationdab.mp3?ref=RF Title1=lovenation
 http://s2.radio.co:80/sf25229e16/listen
 #EXTINF:0, - K Free
 https://kfre.s3.amazonaws.com/truehd/FLAC/program.m3u8
-#EXTINF:0, - Radio 90fm
-http://stream.radio90.fm:2000/stream
-#EXTINF:0, - Radio Summer
-http://flacradio.ru:1110/stream
-#EXTINF:0, - Radio Calico
-http://radio3.radio-calico.com:8080/calico
 #EXTINF:0, - Radio Sputnik
 https://radiosputnik.nl:8443/flac
-#EXTINF:0, - Frequence3
-https://frequence3.net-radio.fr/frequence3.flac
-#EXTINF:0, - The Music Machine 1
-https://msmn3.co/proxy/x1mp31/stream
-#EXTINF:0, - The Music Machine 2
-https://msmn3.co/proxy/x2mp31/stream
+#EXTINF:0, - Solar Radio
+http://listen-nme.sharp-stream.com/nme1high.mp3
 #EXTINF:0, - Le Bon Mix Soft
 https://stream9.xdevel.com/audio1s976748-1515/stream/icecast.audio
 #EXTINF:0, - Le Bon Mix Dynamic
@@ -321,8 +297,6 @@ https://stream10.xdevel.com/audio15s976748-2112/stream/icecast.audio
 https://stream10.xdevel.com/audio12s976748-1798/stream/icecast.audio
 #EXTINF:0, - Haarlem Shuffle Radio
 https://stream.tbmp.nl:8000/haarlemshuffle.flac
-#EXTINF:0, - Radio Jeunes Reims
-http://stream.rjrradio.fr:8000/rjr-dab.flac
 #EXTINF:0, - Soma The In-Sound
 http://ice4.somafm.com/insound-256-mp3
 #EXTINF:0,SomaFM - Soma Bossa Beyond
@@ -343,12 +317,6 @@ http://ice6.somafm.com/sonicuniverse-256-mp3
 https://cdn05.radio.cloud:8128/AIDA-OMNIA-GAI
 #EXTINF:0, - DJam
 https://stream10.xdevel.com/audio15s976748-2280/stream/icecast.audio
-#EXTINF:0, - ISEKOI Radio
-https://isekoi-radio.com/listen/isekoi/radio.flac
-#EXTINF:0, - ISEKOI Radio Ambient
-https://isekoi-radio.com/listen/ambient/ambientradio.flac
-#EXTINF:0, - HiFi Dream Radio
-https://cdn06-us-east.radio.cloud/80ba63862a97bd69c593cc7a2ccaab1c_hq
 #EXTINF:0, - BeeRadio Classics
 http://stream.beeradio.nl/classics
 #EXTINF:0, - TNM Radio
@@ -363,3 +331,5 @@ https://radio.serrebiradio.com/listen/serrebiradio/SerrebiRadio
 https://stream.newageradio.gr/listen/hq/radio.flac
 #EXTINF:0, - Sector Terra-Flac
 http://89.223.45.5:8000/terra-flac
+#EXTINF:0, - Disco Magic
+http://radio.discomagic.ru/all
