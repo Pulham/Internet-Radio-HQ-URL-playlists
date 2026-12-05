@@ -368,5 +368,12 @@ m3u file listing mainly high quality internet radio streams (a few lower bitrate
 
 09 Sep 2026 - Added Sector Terra-flac
 
+05 Dec 2026 - Too many changes to list. Many deletes (no longer working), a few URL changes, and some new Radio Paradise channels (some VPN issues with some channels - using a Canadian node seems to help)
+
+05 Dec 2026 - Hi Line channels seem to be in trouble with some not working - left for the moment to see if they recover
+
+05 Dec 2026 - Added Disco Magic (req from SVorobiev-ru via Github)
+
+
 
 
